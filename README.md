@@ -1,4 +1,4 @@
-# abbeedo7.github.io
+    # abbeedo7.github.io
 لتثبيت التطبيقات للايفون والايباد بالجلبريك وبدون جلبريك
 difficulties <- seq(1:9)
 pgeom(1e9, 1 / (2 ** (4 * difficulties)), lower=F)
